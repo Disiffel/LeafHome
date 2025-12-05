@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Зелёный Уголок - Галерея растений</title>
+    <link rel="stylesheet" href="../styles/style.css" />
+    <link rel="stylesheet" href="../styles/header.css" />
+    <link rel="stylesheet" href="../styles/footer.css" />
+    <link rel="stylesheet" href="../styles/gallery-main.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="../scripts/script.js" defer></script>
+    <script src="../scripts/gallery.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <h1>Зелёный Уголок</h1>
+      <p>Ваш гид по уходу за комнатными растениями</p>
+      <button class="burger-menu" aria-label="Открыть меню">
+          <span></span>
+          <span></span>
+          <span></span>
+      </button>
+      <nav>
+        <ul>
+          <li><a href="../index.html">Главная</a></li>
+          <li><a href="./about.html">О нас</a></li>
+          <li><a href="./catalog.html">Каталог растений</a></li>
+          <li><a href="./tips.html">Советы по уходу</a></li>
+          <li><a href="./gallery.html" class="link active">Галерея</a></li>
+          <li><a href="./contact.html">Контакты</a></li>
+        </ul>
+      </nav>
+    </header>
+    
+    <main>
+      <section class="gallery-hero">
+        <div class="hero-content">
+          <h1>Галерея растений</h1>
+          <p>Вдохновляйтесь красотой природы! Здесь вы найдете фотографии наших зелёных друзей в разных интерьерах и условиях</p>
+          <div class="gallery-stats">
+            <div class="stat-item">
+              <i class="fas fa-images"></i>
+              <span>50+ фотографий</span>
+            </div>
+            <div class="stat-item">
+              <i class="fas fa-tags"></i>
+              <span>4 категории</span>
+            </div>
+            <div class="stat-item">
+              <i class="fas fa-heart"></i>
+              <span>Избранное</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="gallery-filters">
+        <div class="filter-container">
+          <h3>Фильтры:</h3>
+          <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">Все растения</button>
+            <button class="filter-btn" data-filter="tropical">Тропические</button>
+            <button class="filter-btn" data-filter="succulent">Суккуленты</button>
+            <button class="filter-btn" data-filter="flowering">Цветущие</button>
+            <button class="filter-btn" data-filter="air-purifying">Очищающие воздух</button>
+          </div>
+          <div class="view-controls">
+            <button class="view-btn" data-view="grid"><i class="fas fa-th"></i></button>
+            <button class="view-btn active" data-view="masonry"><i class="fas fa-th-large"></i></button>
+            <button class="view-btn" data-view="list"><i class="fas fa-list"></i></button>
+          </div>
+        </div>
+      </section>
+
+      <section class="gallery-main">
+        <div class="gallery-container grid-view" id="galleryContainer">
+        </div>
+      </section>
+
+      <section class="gallery-featured">
+        <h2>Растения месяца</h2>
+        <p class="section-subtitle">Самые популярные растения в интерьерах наших клиентов</p>
+        
+        <div class="featured-plants">
+          <div class="featured-plant">
+            <div class="featured-image">
+              <img src="../img/monstera-v-interere.jpg" alt="Монстера в гостиной">
+              <div class="featured-badge">Тренд 2025</div>
+            </div>
+            <div class="featured-content">
+              <h3>Монстера в современной гостиной</h3>
+              <p>Большие резные листья монстеры создают эффектный акцент в минималистичном интерьере.</p>
+              <div class="plant-details">
+                <span><i class="fas fa-sun"></i> Яркий рассеянный свет</span>
+                <span><i class="fas fa-home"></i> Гостиная, офис</span>
+                <span><i class="fas fa-heart"></i> 245 лайков</span>
+              </div>
+            </div>
+          </div>
+          
+          <div class="featured-plant">
+            <div class="featured-image">
+              <img src="../img/paporotnik-gallery.jpg" alt="Подвесные растения">
+              <div class="featured-badge">Эко-стиль</div>
+            </div>
+            <div class="featured-content">
+              <h3>Вертикальное озеленение</h3>
+              <p>Подвесные кашпо с плющом и традесканцией создают живую стену на кухне.</p>
+              <div class="plant-details">
+                <span><i class="fas fa-sun"></i> Умеренный свет</span>
+                <span><i class="fas fa-home"></i> Кухня, балкон</span>
+                <span><i class="fas fa-heart"></i> 189 лайков</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="gallery-upload">
+        <div class="upload-container">
+          <h2>Поделитесь своим зелёным уголком</h2>
+          <p>Добавьте фотографию своего растения и вдохновите других!</p>
+          <div class="upload-box">
+            <i class="fas fa-cloud-upload-alt"></i>
+            <p>Перетащите фото сюда или</p>
+            <button class="btn primary" id="uploadBtn">Выбрать файл</button>
+            <input type="file" id="fileInput" accept="image/*" style="display: none;">
+            <p class="upload-note">Поддерживаются форматы JPG, PNG до 5MB</p>
+          </div>
+        </div>
+      </section>
+
+      <div class="lightbox" id="lightbox">
+        <div class="lightbox-content">
+          <button class="lightbox-close">&times;</button>
+          <button class="lightbox-prev"><i class="fas fa-chevron-left"></i></button>
+          <button class="lightbox-next"><i class="fas fa-chevron-right"></i></button>
+          <div class="lightbox-image-container">
+            <img id="lightboxImage" src="" alt="">
+          </div>
+          <div class="lightbox-info">
+            <h3 id="lightboxTitle"></h3>
+            <p id="lightboxDesc"></p>
+            <div class="lightbox-actions">
+              <button class="btn-like"><i class="far fa-heart"></i> <span>Лайк</span></button>
+              <button class="btn-download"><i class="fas fa-download"></i> Скачать</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    
+    <footer>
+      <p>
+        &copy; 2025 Зелёный Уголок. Все права защищены. |
+        <a href="./contact.html">Свяжитесь с нами</a>
+      </p>
+    </footer>
+  </body>
+</html>

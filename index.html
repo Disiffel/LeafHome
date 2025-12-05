@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Зелёный Уголок - Домашний сад</title>
+    <link rel="stylesheet" href="./styles/style.css" />
+    <link rel="stylesheet" href="./styles/header.css" />
+    <link rel="stylesheet" href="./styles/footer.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="./scripts/script.js" defer></script>
+    <script src="./scripts/burger.js" defer></script>
+    <script src="./scripts/loader.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <h1>Зелёный Уголок</h1>
+      <p>Ваш гид по уходу за комнатными растениями</p>
+      <button class="burger-menu" aria-label="Открыть меню">
+          <span></span>
+          <span></span>
+          <span></span>
+      </button>
+      <nav>
+          <ul>
+              <li><a href="./index.html" class="link active">Главная</a></li>
+              <li><a href="./pages/about.html">О нас</a></li>
+              <li><a href="./pages/catalog.html">Каталог растений</a></li>
+              <li><a href="./pages/tips.html">Советы по уходу</a></li>
+              <li><a href="./pages/gallery.html">Галерея</a></li>
+              <li><a href="./pages/contact.html">Контакты</a></li>
+          </ul>
+      </nav>
+    </header>
+    
+    <main>
+      <section class="hero-section">
+        <div class="hero-content">
+          <h2>Преобразите свой дом с помощью зелени</h2>
+          <p>Откройте для себя мир комнатных растений и создайте свой собственный оазис спокойствия и красоты</p>
+          <div class="hero-buttons">
+            <a href="./pages/catalog.html" class="btn primary">Выбрать растение</a>
+            <a href="./pages/tips.html" class="btn secondary">Узнать об уходе</a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <img src="./img/hero-plant.png" alt="Красивое комнатное растение">
+        </div>
+      </section>
+
+      <section class="benefits-section">
+        <h2>Почему растения делают жизнь лучше?</h2>
+        <div class="benefits-grid">
+          <div class="benefit-card">
+            <i class="fas fa-wind"></i>
+            <h3>Чистый воздух</h3>
+            <p>Растения естественным образом очищают воздух от токсинов и насыщают его кислородом</p>
+          </div>
+          <div class="benefit-card">
+            <i class="fas fa-heart"></i>
+            <h3>Снижение стресса</h3>
+            <p>Уход за растениями помогает расслабиться и снижает уровень тревожности</p>
+          </div>
+          <div class="benefit-card">
+            <i class="fas fa-home"></i>
+            <h3>Уют в доме</h3>
+            <p>Зелень создает теплую и уютную атмосферу, преображая любое пространство</p>
+          </div>
+          <div class="benefit-card">
+            <i class="fas fa-seedling"></i>
+            <h3>Простота ухода</h3>
+            <p>Многие растения неприхотливы и подходят даже для начинающих садоводов</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="featured-plants">
+        <h2>Популярные растения</h2>
+        <p class="section-subtitle">Идеальные варианты для начала вашего зеленого путешествия</p>
+        <div class="plant-cards">
+          <div class="card">
+            <div class="card-badge">Для начинающих</div>
+            <img src="./img/monstera.jpg" alt="Монстера" />
+            <h3>Монстера</h3>
+            <p>Эффектное растение с резными листьями. Любит свет и умеренный полив.</p>
+            <div class="card-footer">
+              <span class="plant-feature"><i class="fas fa-sun"></i> Средний свет</span>
+              <span class="plant-feature"><i class="fas fa-tint"></i> Умеренный полив</span>
+            </div>
+            <a href="./pages/catalog.html#monstera">Подробнее</a>
+          </div>
+          <div class="card">
+            <div class="card-badge">Лечебные свойства</div>
+            <img src="./img/aloe.jpg" alt="Алоэ" />
+            <h3>Алоэ</h3>
+            <p>Суккулент с целебными свойствами. Неприхотлив и идеален для любого дома.</p>
+            <div class="card-footer">
+              <span class="plant-feature"><i class="fas fa-sun"></i> Яркий свет</span>
+              <span class="plant-feature"><i class="fas fa-tint"></i> Редкий полив</span>
+            </div>
+            <a href="./pages/catalog.html#aloe">Подробнее</a>
+          </div>
+          <div class="card">
+            <div class="card-badge">Очищает воздух</div>
+            <img src="./img/snake-plant.jpg" alt="Змеиная трава" />
+            <h3>Змеиная трава</h3>
+            <p>Выносливое растение, которое отлично очищает воздух и растет даже в тени.</p>
+            <div class="card-footer">
+              <span class="plant-feature"><i class="fas fa-sun"></i> Любой свет</span>
+              <span class="plant-feature"><i class="fas fa-tint"></i> Минимальный полив</span>
+            </div>
+            <a href="./pages/catalog.html#snake-plant">Подробнее</a>
+          </div>
+        </div>
+        <div class="section-cta">
+          <a href="./pages/catalog.html" class="btn outline">Смотреть весь каталог</a>
+        </div>
+      </section>
+
+      <section class="tips-section">
+        <div class="tips-content">
+          <h2>Не знаете с чего начать?</h2>
+          <p>Мы подготовили полезные руководства для начинающих растениеводов</p>
+          <ul class="tips-list">
+            <li><i class="fas fa-check-circle"></i> Как выбрать первое растение</li>
+            <li><i class="fas fa-check-circle"></i> Основные правила полива</li>
+            <li><i class="fas fa-check-circle"></i> Определяем уровень освещения</li>
+            <li><i class="fas fa-check-circle"></i> Пересадка и уход за почвой</li>
+          </ul>
+          <a href="./pages/tips.html" class="btn primary">Изучить советы</a>
+        </div>
+        <div class="tips-image">
+          <img src="./img/care-tips.jpg" alt="Уход за растениями">
+        </div>
+      </section>
+
+      <section class="cta-section">
+        <div class="cta-content">
+          <h2>Готовы создать свой зеленый уголок?</h2>
+          <p>Присоединяйтесь к нашему сообществу любителей растений</p>
+          <div class="cta-buttons">
+            <a href="./pages/contact.html" class="btn primary">Задать вопрос</a>
+            <a href="./pages/gallery.html" class="btn outline">Вдохновиться</a>
+          </div>
+        </div>
+      </section>
+    </main>
+    
+    <footer>
+      <p>
+        &copy; 2025 Зелёный Уголок. Все права защищены. |
+        <a href="./pages/contact.html">Свяжитесь с нами</a>
+      </p>
+    </footer>
+  </body>
+</html>

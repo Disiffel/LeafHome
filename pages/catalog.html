@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Зелёный Уголок - Домашний сад</title>
+    <link rel="stylesheet" href="../styles/style.css" />
+    <link rel="stylesheet" href="../styles/header.css" />
+    <link rel="stylesheet" href="../styles/footer.css" />
+    <link rel="stylesheet" href="../styles/catalog-modal.css" />
+    <script src="../scripts/script.js" defer></script>
+    <script src="../scripts/catalog-modal.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <h1>Зелёный Уголок</h1>
+      <p>Ваш гид по уходу за комнатными растениями</p>
+      <nav>
+        <ul>
+          <li><a href="../index.html">Главная</a></li>
+          <li><a href="./about.html">О нас</a></li>
+          <li><a href="./catalog.html" class="link active">Каталог растений</a></li>
+          <li><a href="./tips.html">Советы по уходу</a></li>
+          <li><a href="./gallery.html">Галерея</a></li>
+          <li><a href="./contact.html">Контакты</a></li>
+        </ul>
+      </nav>
+    </header>
+     <main>
+        <section>
+            <h2>Каталог растений</h2>
+            <p>Выберите своё зелёное сокровище. Мы собрали популярные комнатные растения с краткими описаниями и советами по уходу.</p>
+            <div class="plant-cards">
+                <div class="card" id="monstera">
+                    <img src="../img/monstera.jpg" alt="Монстера">
+                    <h3>Монстера</h3>
+                    <p>Тропическое растение с большими листьями. Любит яркий свет и умеренный полив. Идеально для больших помещений.</p>
+                    <div class="card-actions">
+                        <button class="btn-more" data-plant="monstera">Подробнее</button>
+                    </div>
+                </div>
+                <div class="card" id="aloe">
+                    <img src="../img/aloe.jpg" alt="Алоэ">
+                    <h3>Алоэ</h3>
+                    <p>Суккулент с лечебными свойствами. Выдерживает засуху и любит солнце. Прост в уходе для начинающих.</p>
+                    <div class="card-actions">
+                        <button class="btn-more" data-plant="aloe">Подробнее</button>
+                    </div>
+                </div>
+                <div class="card" id="snake-plant">
+                    <img src="../img/snake-plant.jpg" alt="Змеиная трава">
+                    <h3>Змеиная трава</h3>
+                    <p>Неприхотливое растение, очищающее воздух. Хорошо растёт в тени и редко требует полива.</p>
+                    <div class="card-actions">
+                        <button class="btn-more" data-plant="snake-plant">Подробнее</button>
+                    </div>
+                </div>
+                <div class="card" id="pothos">
+                    <img src="../img/pothos.jpg" alt="Плющ">
+                    <h3>Плющ (Потоc)</h3>
+                    <p>Вьющееся растение с зелёными листьями. Легко размножается и растёт в любых условиях.</p>
+                    <div class="card-actions">
+                        <button class="btn-more" data-plant="pothos">Подробнее</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>    
+    <footer>
+      <p>
+        &copy; 2025 Зелёный Уголок. Все права защищены. |
+        <a href="./contact.html">Свяжитесь с нами</a>
+      </p>
+    </footer>
+</body>
+</html>

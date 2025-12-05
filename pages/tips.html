@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Зелёный Уголок - Советы по уходу</title>
+    <link rel="stylesheet" href="../styles/style.css" />
+    <link rel="stylesheet" href="../styles/header.css" />
+    <link rel="stylesheet" href="../styles/footer.css" />
+    <link rel="stylesheet" href="../styles/tips.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <script src="../scripts/burger.js" defer></script>
+    <script src="../scripts/tips.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <h1>Зелёный Уголок</h1>
+      <p>Ваш гид по уходу за комнатными растениями</p>
+      <button class="burger-menu" aria-label="Открыть меню">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav>
+        <ul>
+          <li><a href="../index.html">Главная</a></li>
+          <li><a href="./about.html">О нас</a></li>
+          <li><a href="./catalog.html">Каталог растений</a></li>
+          <li><a href="./tips.html" class="link active">Советы по уходу</a></li>
+          <li><a href="./gallery.html">Галерея</a></li>
+          <li><a href="./contact.html">Контакты</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="tips-hero">
+        <div class="hero-content">
+          <h1>Мастер-класс по уходу за растениями</h1>
+          <p>
+            Станьте настоящим экспертом по комнатным растениям с нашими
+            проверенными советами
+          </p>
+          <div class="hero-stats">
+            <div class="stat-item">
+              <i class="fas fa-leaf"></i>
+              <span>50+ советов</span>
+            </div>
+            <div class="stat-item">
+              <i class="fas fa-clock"></i>
+              <span>10 лет опыта</span>
+            </div>
+            <div class="stat-item">
+              <i class="fas fa-users"></i>
+              <span>1000+ учеников</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="tips-container">
+        <div class="tips-sidebar">
+          <h3><i class="fas fa-bookmark"></i> Навигация</h3>
+          <nav class="tips-nav">
+            <a href="#basics" class="nav-link active"
+              ><i class="fas fa-seedling"></i> Основы</a
+            >
+            <a href="#watering" class="nav-link"
+              ><i class="fas fa-tint"></i> Полив</a
+            >
+            <a href="#light" class="nav-link"
+              ><i class="fas fa-sun"></i> Свет</a
+            >
+            <a href="#specific" class="nav-link"
+              ><i class="fas fa-leaf"></i> Для растений</a
+            >
+          </nav>
+
+          <div class="quick-tips">
+            <h3><i class="fas fa-bolt"></i> Быстрые советы</h3>
+            <ul>
+              <li>Летом поливайте утром, зимой — днем</li>
+              <li>Раз в месяц поворачивайте растения</li>
+              <li>Опрыскивайте тропические растения</li>
+              <li>Используйте отстоянную воду</li>
+            </ul>
+          </div>
+
+          <div class="seasonal-tip">
+            <h3><i class="fas fa-calendar-alt"></i> Совет сезона</h3>
+            <p>Зимой сократите полив на 50% и уберите растения от батарей.</p>
+            <div class="season-progress">
+              <div class="progress-bar">
+                <div class="progress-fill" style="width: 75%"></div>
+              </div>
+              <span>Зима - 75%</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="tips-content">
+          <section id="basics" class="tip-section">
+            <h2><i class="fas fa-seedling"></i> Основы ухода за растениями</h2>
+            <div class="tip-card">
+              <div class="tip-icon">
+                <i class="fas fa-hand-sparkles"></i>
+              </div>
+              <div class="tip-text">
+                <h3>Начните с простого</h3>
+                <p>
+                  Выберите неприхотливые растения для начала: сансевиерию,
+                  замиокулькас или эпипремнум.
+                </p>
+              </div>
+            </div>
+          </section>
+
+          <section id="watering" class="tip-section">
+            <h2><i class="fas fa-tint"></i> Искусство полива</h2>
+
+            <div class="watering-guide">
+              <h3>Определите потребности вашего растения</h3>
+              <div class="watering-cards">
+                <div class="watering-card" data-type="succulent">
+                  <i class="fas fa-cactus"></i>
+                  <h4>Суккуленты</h4>
+                  <p>Поливайте раз в 2-3 недели</p>
+                  <div class="water-meter">
+                    <div class="meter-fill low"></div>
+                    <span>Низкая</span>
+                  </div>
+                </div>
+                <div class="watering-card" data-type="tropical">
+                  <i class="fas fa-leaf"></i>
+                  <h4>Тропические</h4>
+                  <p>Поливайте раз в 5-7 дней</p>
+                  <div class="water-meter">
+                    <div class="meter-fill medium"></div>
+                    <span>Средняя</span>
+                  </div>
+                </div>
+                <div class="watering-card" data-type="aquatic">
+                  <i class="fas fa-water"></i>
+                  <h4>Влаголюбивые</h4>
+                  <p>Поливайте каждые 2-3 дня</p>
+                  <div class="water-meter">
+                    <div class="meter-fill high"></div>
+                    <span>Высокая</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="watering-tips">
+                <h4><i class="fas fa-lightbulb"></i> Простые правила:</h4>
+                <ul>
+                  <li>
+                    <strong>Проверка пальцем:</strong> Воткните палец на 2 см в
+                    почву — если сухо, пора поливать
+                  </li>
+                  <li>
+                    <strong>Время суток:</strong> Поливайте утром, чтобы
+                    растение успело впитать влагу
+                  </li>
+                  <li>
+                    <strong>Температура воды:</strong> Используйте воду
+                    комнатной температуры
+                  </li>
+                  <li>
+                    <strong>Дренаж:</strong> Не допускайте застоя воды в поддоне
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </section>
+
+          <section id="light" class="tip-section">
+            <h2><i class="fas fa-sun"></i> Световой режим</h2>
+
+            <div class="light-plant-match">
+              <h3>Найдите идеальное место</h3>
+              <div class="light-illustration">
+                <div class="window">
+                  <div class="sunlight intense" data-direction="south">
+                    <i class="fas fa-sun"></i>
+                    <span>Южное окно</span>
+                    <p>Кактусы, суккуленты</p>
+                  </div>
+                  <div class="sunlight moderate" data-direction="east">
+                    <i class="fas fa-sun"></i>
+                    <span>Восточное окно</span>
+                    <p>Фикусы, орхидеи</p>
+                  </div>
+                  <div class="sunlight low" data-direction="north">
+                    <i class="fas fa-cloud-sun"></i>
+                    <span>Северное окно</span>
+                    <p>Папоротники, плющи</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section id="specific" class="tip-section">
+            <h2><i class="fas fa-leaf"></i> Советы для конкретных растений</h2>
+
+            <div class="plant-accordion">
+              <div class="accordion-item">
+                <div class="accordion-header" data-plant="monstera">
+                  <i class="fas fa-leaf"></i>
+                  <h3>Монстера</h3>
+                  <span class="difficulty easy">Легко</span>
+                </div>
+                <div class="accordion-content" id="monstera-care">
+                  <div class="care-grid">
+                    <div class="care-item">
+                      <i class="fas fa-tint"></i>
+                      <h4>Полив</h4>
+                      <p>
+                        Поливайте, когда верхние 3-4 см почвы подсохнут. Летом -
+                        раз в 7-10 дней, зимой - раз в 14-20 дней.
+                      </p>
+                    </div>
+                    <div class="care-item">
+                      <i class="fas fa-sun"></i>
+                      <h4>Свет</h4>
+                      <p>
+                        Яркий рассеянный свет, полутень. Избегайте прямых
+                        солнечных лучей в полдень.
+                      </p>
+                    </div>
+                    <div class="care-item">
+                      <i class="fas fa-thermometer-half"></i>
+                      <h4>Температура</h4>
+                      <p>
+                        20-25°C летом, не ниже 16°C зимой. Боится сквозняков.
+                      </p>
+                    </div>
+                    <div class="care-item">
+                      <i class="fas fa-wind"></i>
+                      <h4>Влажность</h4>
+                      <p>
+                        Высокая (60-80%). Регулярно опрыскивайте или используйте
+                        увлажнитель.
+                      </p>
+                    </div>
+                  </div>
+                  <div class="problem-solver">
+                    <h4><i class="fas fa-stethoscope"></i> Решение проблем:</h4>
+                    <p>
+                      <strong>Желтые листья:</strong> Перелив → Сократите полив,
+                      проверьте дренаж
+                    </p>
+                    <p>
+                      <strong>Коричневые сухие края:</strong> Сухой воздух →
+                      Увеличьте влажность
+                    </p>
+                    <p>
+                      <strong>Отсутствие отверстий в листьях:</strong> Мало
+                      света → Переставьте в более светлое место
+                    </p>
+                    <p>
+                      <strong>Вялые поникшие листья:</strong> Недостаток полива
+                      → Полейте растение
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <div class="accordion-header" data-plant="aloe">
+                  <i class="fas fa-hand-holding-medical"></i>
+                  <h3>Алоэ Вера</h3>
+                  <span class="difficulty very-easy">Очень легко</span>
+                </div>
+                <div class="accordion-content" id="aloe-care">
+                  <div class="care-grid">
+                    <div class="care-item">
+                      <i class="fas fa-tint"></i>
+                      <h4>Полив</h4>
+                      <p>
+                        Обильно, но редко. Давайте почве полностью просохнуть
+                        между поливами. Летом - раз в 2-3 недели, зимой - раз в
+                        месяц.
+                      </p>
+                    </div>
+                    <div class="care-item">
+                      <i class="fas fa-sun"></i>
+                      <h4>Свет</h4>
+                      <p>
+                        Яркий прямой свет. Может выдерживать прямые солнечные
+                        лучи. При недостатке света вытягивается.
+                      </p>
+                    </div>
+                    <div class="care-item">
+                      <i class="fas fa-thermometer-half"></i>
+                      <h4>Температура</h4>
+                      <p>
+                        18-26°C летом, 10-15°C зимой (период покоя). Выдерживает
+                        кратковременные понижения до +5°C.
+                      </p>
+                    </div>
+                    <div class="care-item">
+                      <i class="fas fa-wind"></i>
+                      <h4>Влажность</h4>
+                      <p>
+                        Низкая. Не требует опрыскивания. Хорошо переносит сухой
+                        воздух квартир.
+                      </p>
+                    </div>
+                  </div>
+                  <div class="problem-solver">
+                    <h4><i class="fas fa-stethoscope"></i> Решение проблем:</h4>
+                    <p>
+                      <strong>Мягкие темные листья:</strong> Перелив →
+                      Прекратите полив, проверьте корни на гниль
+                    </p>
+                    <p>
+                      <strong>Красные или коричневые листья:</strong> Избыток
+                      солнца → Притените в полдень
+                    </p>
+                    <p>
+                      <strong>Бледные вытянутые листья:</strong> Недостаток
+                      света → Переставьте на более светлое место
+                    </p>
+                    <p>
+                      <strong>Сухие коричневые кончики:</strong> Естественный
+                      рост или недостаток полива → Увеличьте полив
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <div class="accordion-header" data-plant="snake-plant">
+                  <i class="fas fa-lungs"></i>
+                  <h3>Сансевиерия (Тещин язык)</h3>
+                  <span class="difficulty very-easy">Очень легко</span>
+                </div>
+                <div class="accordion-content" id="snake-plant-care">
+                  <div class="care-grid">
+                    <div class="care-item">
+                      <i class="fas fa-tint"></i>
+                      <h4>Полив</h4>
+                      <p>
+                        Очень умеренный. Поливайте только когда почва полностью
+                        сухая. Летом - раз в 2-3 недели, зимой - раз в месяц или
+                        реже.
+                      </p>
+                    </div>
+                    <div class="care-item">
+                      <i class="fas fa-sun"></i>
+                      <h4>Свет</h4>
+                      <p>
+                        От яркого рассеянного до полутени. Переносит слабое
+                        освещение, но пестролистные формы требуют больше света.
+                      </p>
+                    </div>
+                    <div class="care-item">
+                      <i class="fas fa-thermometer-half"></i>
+                      <h4>Температура</h4>
+                      <p>
+                        18-25°C, выдерживает перепады от 12°C до 30°C. Избегайте
+                        сквозняков и резких перепадов.
+                      </p>
+                    </div>
+                    <div class="care-item">
+                      <i class="fas fa-wind"></i>
+                      <h4>Влажность</h4>
+                      <p>
+                        Любая. Отлично переносит сухой воздух. Опрыскивание не
+                        требуется, может вызвать гниль.
+                      </p>
+                    </div>
+                  </div>
+                  <div class="problem-solver">
+                    <h4><i class="fas fa-stethoscope"></i> Решение проблем:</h4>
+                    <p>
+                      <strong>Мягкие желтые листья у основания:</strong> Перелив
+                      и корневая гниль → Прекратите полив, пересадите
+                    </p>
+                    <p>
+                      <strong>Сухие коричневые пятна на листьях:</strong>
+                      Солнечный ожог → Уберите от прямого солнца
+                    </p>
+                    <p>
+                      <strong>Бледные листья, медленный рост:</strong>
+                      Недостаток света → Переставьте в более светлое место
+                    </p>
+                    <p>
+                      <strong>Сморщенные листья:</strong> Длительная засуха →
+                      Полейте растение
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="pro-tips">
+            <h2><i class="fas fa-crown"></i> Профессиональные лайфхаки</h2>
+            <div class="pro-tips-grid">
+              <div class="pro-tip">
+                <div class="pro-tip-icon">
+                  <i class="fas fa-magic"></i>
+                </div>
+                <h3>Кофейная гуща</h3>
+                <p>Смешайте с почвой для кислотолюбивых растений</p>
+              </div>
+              <div class="pro-tip">
+                <div class="pro-tip-icon">
+                  <i class="fas fa-ban"></i>
+                </div>
+                <h3>Банановая кожура</h3>
+                <p>Замочите в воде на сутки для натурального удобрения</p>
+              </div>
+              <div class="pro-tip">
+                <div class="pro-tip-icon">
+                  <i class="fas fa-shower"></i>
+                </div>
+                <h3>Душ для растений</h3>
+                <p>Раз в месяц промывайте листья под душем</p>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <p>
+        &copy; 2025 Зелёный Уголок. Все права защищены. |
+        <a href="./contact.html">Свяжитесь с нами</a>
+      </p>
+    </footer>
+  </body>
+</html>

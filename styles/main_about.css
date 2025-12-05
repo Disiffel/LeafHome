@@ -1,0 +1,101 @@
+.hero {
+  text-align: center;
+  padding: 4rem 2rem;
+  background: url("https://via.placeholder.com/1200x400/4caf50/ffffff?text=Green+Corner")
+    no-repeat center/cover;
+  color: white;
+  position: relative;
+}
+.hero::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: #4caf50;
+}
+.hero h1,
+.hero p {
+  position: relative;
+  z-index: 1;
+}
+.hero h1 {
+  font-family: "Playfair Display", serif;
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+.hero p {
+  font-size: 1.2rem;
+}
+.content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 3rem 2rem;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  margin-top: -2rem;
+  position: relative;
+  z-index: 2;
+  margin-bottom: 30px;
+}
+.content h2 {
+  font-family: "Playfair Display", serif;
+  color: #4caf50;
+  border-bottom: 2px solid #66bb6a;
+  padding-bottom: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+.content p {
+  margin-bottom: 1.5rem;
+}
+.content ul {
+  margin-left: 1.5rem;
+  margin-bottom: 2rem;
+}
+.content li {
+  margin-bottom: 0.5rem;
+}
+.team {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: center;
+  margin-bottom: 2rem;
+}
+.team-member {
+  background: #f9f9f9;
+  border-radius: 8px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  width: 300px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.team-member:hover {
+  transform: translateY(-5px);
+  box-shadow: 
+  0 4px 16px green,
+  0 10px 20px #4caf50;
+}
+.team-member h3 {
+  color: #4caf50;
+  margin-bottom: 0.5rem;
+}
+.team-member em {
+  color: #666;
+}
+blockquote {
+  font-style: italic;
+  border-left: 4px solid #4caf50;
+  padding-left: 1rem;
+  margin: 2rem 0;
+  color: #555;
+}
+blockquote cite {
+  display: block;
+  text-align: right;
+  margin-top: 1rem;
+  font-weight: bold;
+}
